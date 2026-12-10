@@ -18,13 +18,27 @@ def zarizeni():
         b'\x09 ',  # Beats Studio3
         b'\x17 ',  # Beats Studio Pro
     ]
-    zarizeni = random.choice(b)
+    choice = random.choice(b)
     apple_zarizeni = (
             b'\x1e\xffL\x00\x07\x19\x07'
-            + zarizeni
+            + choice
             + b'u\xaa0\x01\x00\x00E\x12\x12\x12\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
     )
     return apple_zarizeni
 
-if __name__ == "__main__":
-    zarizeni()
+def akce():
+    ac = [
+        b'\x27',  # Apple TV Setup
+        b'\x04',  # Wi-Fi Password Sharing
+        b'\x09',  # AirDrop
+        b'\x02',  # iOS Setup (Nový iPhone)
+        b'\x0b',  # Apple Watch Setup
+        b'\x06',  # HomePod Setup
+        b'\x13',  # Apple TV Keyboard
+        b'\x2b',  # HomeKit Setup
+    ]
+    choice = random.choice(ac)
+    tag = random.randbytes(3)
+
+    p = b'\x02\x01\x06\x0a\xffL\x00\x0f\x05\xc1' + choice + tag
+    return p
