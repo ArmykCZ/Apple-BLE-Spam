@@ -19,12 +19,12 @@ def zarizeni():
         b'\x17 ',  # Beats Studio Pro
     ]
     choice = random.choice(b)
-    apple_zarizeni = (
+    a_choice = (
             b'\x1e\xffL\x00\x07\x19\x07'
             + choice
             + b'u\xaa0\x01\x00\x00E\x12\x12\x12\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
     )
-    return apple_zarizeni
+    return a_choice
 
 def akce():
     ac = [
