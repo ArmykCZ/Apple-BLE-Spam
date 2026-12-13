@@ -35,7 +35,7 @@ def main():
             z = random_akce()
             send_cmd(bt, HCI_Cmd_LE_Set_Advertise_Enable(enable=0))
             send_cmd(bt, HCI_Cmd_LE_Set_Random_Address(address=r))
-            send_cmd(bt, HCI_Cmd_LE_Set_Advertising_Data(len=len(z), data=z.ljust(31, '\x00')))
+            send_cmd(bt, HCI_Cmd_LE_Set_Advertising_Data(len=len(z), data=z.ljust(31, b'\x00')))
             send_cmd(bt, HCI_Cmd_LE_Set_Advertise_Enable(enable=1))
             print(f"Advertising with MAC: {r}")
             time.sleep(3)
