@@ -42,3 +42,8 @@ def akce():
 
     p = b'\x02\x01\x06\x0a\xffL\x00\x0f\x05\xc1' + choice + tag
     return p
+
+def random_akce():
+    moznost = [zarizeni(), akce()]
+    funkce = random.choice(moznost)
+    return funkce
