@@ -1,5 +1,4 @@
 # Apple-BLE-Spam
-> **Status:** Work in Progress (Actively developing and refactoring)
 
 ## Overview
 This is a personal educational project built in Python using the `Scapy` library to explore low-level Bluetooth Low Energy (BLE) communication. The primary goal is to understand how raw HCI (Host Controller Interface) commands work under the hood and how devices structure and broadcast BLE advertising packets (specifically focusing on proprietary Continuity payloads).
