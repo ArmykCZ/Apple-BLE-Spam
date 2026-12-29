@@ -30,6 +30,3 @@ The main goal of this project was to explore how Bluetooth Low Energy (BLE) adve
 During the final stages of development, I ran into the real-world receiver-side limitations of how modern iOS devices handle incoming advertisements. To trigger an on-screen pop-up or action prompt, the signal strength (RSSI) must exceed a strict proximity threshold—which, in my testing environment, limited the effective range to a maximum of ~1.5 to 2 meters, alongside iOS rate-limiting mechanisms.
 
 Because of these OS-level constraints, I am wrapping up this specific Apple BLE advertising repository here, as further code refactoring or readability improvements wouldn't change the underlying protocol limitations. 
-
-To continue exploring Bluetooth security and packet analysis from the receiving end (passive scanning and decoding nearby device states), check out my follow-up BLE repository:
-👉 **[BLE Passive Scanner & Analyzer](<https://github.com/ArmykCZ/BLE-Passive-Scanner>)**
